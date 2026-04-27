@@ -1,0 +1,52 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-image: url('/shovot.orqa-fon.jpg');
+  background-size: cover;
+  background-attachment: fixed;
+  color: white;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 50px;
+  background-color: rgba(0, 0, 0, 0.5); 
+}
+
+.header a {
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;
+}
+
+.home {
+  text-align: center;
+  padding: 40px;
+}
+
+.home-images {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.home img {
+  width: 45%; 
+  border-radius: 10px;
+  border: 1px solid white;
+}
+
+.home p {
+  background-color: rgba(0, 0, 0, 0.4); 
+  padding: 20px;
+  border-radius: 10px;
+  line-height: 1.5;
+}
+
+.footer {
+  text-align: center;
+  padding: 20px;
+  background-color: rgba(0, 0, 0, 0.5);
+}
